@@ -1,0 +1,53 @@
+/* General styling for the calculator window */
+.root {
+    -fx-background-color: #2D2D2D; /* Dark background */
+}
+
+/* Styling for the display text field */
+.display {
+    -fx-background-color: #4A4A4A;
+    -fx-text-fill: white; /* White text */
+    -fx-border-color: #3D3D3D;
+    -fx-border-width: 2;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 0 10 0 10; /* Right and left padding */
+}
+
+/* Base style for all buttons */
+.button {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 50; /* Makes buttons circular */
+    -fx-border-radius: 50;
+    -fx-pref-height: 65px;
+    -fx-pref-width: 65px;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.4), 5, 0, 0, 1);
+}
+
+.button:hover {
+    -fx-opacity: 0.8; /* Slight fade on hover */
+}
+
+/* Style for the number buttons and the decimal point */
+.number-button {
+    -fx-background-color: #616161;
+}
+
+/* Style for the operator buttons (+, -, etc.) */
+.operator-button {
+    -fx-background-color: #FF9F0A; /* Orange color */
+}
+
+/* Style for the clear (C) button */
+.clear-button {
+    -fx-background-color: #A5A5A5;
+    -fx-text-fill: black;
+}
+
+/* Style for the equals (=) button */
+.equals-button {
+    -fx-background-color: #FF9F0A; /* Orange color */
+}
+
